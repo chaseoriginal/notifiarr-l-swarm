@@ -7,7 +7,7 @@ services:
     restart: unless-stopped
     networks:
     - default
-    image: golift/notifiarr:v0.10.0
+    image: golift/notifiarr:0.10.1
     hostname: notifiarr-l
     environment:
     - PUID=1000
